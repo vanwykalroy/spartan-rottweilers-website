@@ -83,7 +83,7 @@ const DOGS = [
   },
   {
     name: "Spartan Brandy",
-    tag: "Female Bred by Us",
+    tag: "Female Bred by Spartan",
     dob: "08 Nov 2013",
     sire: "Legion Gibson — son of CH Arzadon Tayson (Denmark)",
     dam: "Legion Chevy — daughter of CH Benno v.h. Folconsnest (Belgium)",
@@ -123,7 +123,7 @@ const DOGS = [
   },
   {
     name: "Spartan Jackson",
-    tag: "Stud Male Bred by Spartan",
+    tag: "Male Bred by Spartan",
     dob: "05 Jan 2018",
     sire: "Champ from Royal Breed (Serbia)",
     dam: "Spartan Chloe (Daughter of Arzadon Tayson (Denmark))",
@@ -136,7 +136,7 @@ const DOGS = [
   },
   {
     name: "Spartan Astrix",
-    tag: "Male Bred by Us",
+    tag: "Male Bred by Spartan",
     dob: "28 Feb 2008",
     sire: "Chanteur Salute",
     dam: "Legion Chevy of Spartan",
