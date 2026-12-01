@@ -167,6 +167,7 @@ const PUPPIES = [
   "images/puppies/pup-stare.jpeg",
   "images/puppies/pup-sitting.jpeg",
   "images/puppies/pup-laying-table.jpeg",
+  "images/puppies/pup-playing-grass.jpeg",
 ];
 const PUPPY_PLACEHOLDERS = 10; // How many "Photo coming soon" boxes to show when the list is empty
 

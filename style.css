@@ -396,6 +396,8 @@ button.puppy-tile:hover, button.puppy-tile:focus-visible {
 /* ---------- Contact and enquiry form ---------- */
 #contact { background: var(--surface); border-top: 1px solid var(--rule); }
 .contact-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 3.5rem; }
+/* Name under the contact paragraph: same grey text, one blank line above */
+.contact-signature { color: var(--muted); margin-top: 1.65em; }
 .contact-actions { display: flex; flex-direction: column; gap: 0.9rem; margin-top: 1.5rem; }
 .contact-action {
   display: flex; align-items: center; gap: 0.9rem;
