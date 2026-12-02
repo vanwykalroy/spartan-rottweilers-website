@@ -359,3 +359,8 @@ window.addEventListener('load', () => {
 
 /* ---------- Puts the current year in the footer automatically ---------- */
 document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ---------- Enquiry form: send visitors to the thank-you page after sending ----------
+   The form service needs the page's full web address, so it is worked out here
+   from wherever the site is hosted. No need to change this if the address changes. */
+document.getElementById('formNext').value = new URL('thank-you.html', location.href).href;

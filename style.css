@@ -451,6 +451,12 @@ form.enquiry { display: grid; gap: 1rem; }
   .contact-grid { grid-template-columns: 1fr; }
 }
 
+/* ---------- Thank-you page (shown after an enquiry is sent) ---------- */
+.thank-you { min-height: 70vh; display: flex; align-items: center; }
+.thank-you h1 { font-size: clamp(2rem, 4.5vw, 3rem); margin-top: 0.6rem; color: var(--parchment); }
+.thank-you p { color: var(--muted); max-width: 52ch; margin-bottom: 1rem; }
+.thank-you .btn { margin-top: 1rem; }
+
 /* ---------- Footer ---------- */
 footer {
   padding: 2.5rem 0; text-align: center;

@@ -9,7 +9,7 @@
 <!-- Version number (?v=...): when you change style.css or script.js, raise this
      number here AND on the script line at the bottom of the page. This makes
      visitors' browsers load the new files instead of an old saved copy. -->
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
@@ -138,7 +138,9 @@
            the email subject line, the email layout, and the page shown after sending. -->
       <input type="hidden" name="_subject" value="New puppy enquiry — Spartan Rottweilers website">
       <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_next" value="thank-you.html">
+      <!-- Page shown after sending: thank-you.html. Its full web address is filled in
+           automatically by script.js, so this works on any website address. -->
+      <input type="hidden" name="_next" id="formNext" value="thank-you.html">
       <!-- Spam trap: a hidden box that people never see, but spam bots fill in.
            Messages with this box filled in are thrown away. Leave it as it is. -->
       <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
@@ -194,6 +196,6 @@
   </div>
 </div>
 
-<script src="script.js?v=2"></script> <!-- Raise ?v= when script.js changes (see note at the top) -->
+<script src="script.js?v=3"></script> <!-- Raise ?v= when script.js changes (see note at the top) -->
 </body>
 </html>
