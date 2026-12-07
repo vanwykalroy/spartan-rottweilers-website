@@ -185,7 +185,7 @@ DOGS.forEach((dog, i) => {
   card.setAttribute('data-index', i);
   card.setAttribute('aria-label', 'View ' + dog.name + '\u2019s record');
   card.innerHTML = `
-    <div class="dog-photo"><img src="${dog.photos[0]}" alt="${dog.name}, ${dog.tag}" loading="lazy"></div>
+    <div class="dog-photo"><img src="${dog.photos[0]}" alt="${dog.name}, KUSA registered Rottweiler (${dog.tag})" loading="lazy"></div>
     <div class="dog-info">
       <span class="dog-tag">${dog.tag}</span>
       <h3>${dog.name}</h3>
@@ -218,7 +218,7 @@ if (PUPPIES.length === 0) {
     const tile = document.createElement('button');
     tile.className = 'puppy-tile';
     tile.setAttribute('aria-label', 'View photo: ' + (pup.alt || 'Spartan puppy'));
-    tile.innerHTML = `<img src="${pup.src}" alt="${pup.alt || 'Puppy bred by Spartan Rottweilers'}" loading="lazy">`;
+    tile.innerHTML = `<img src="${pup.src}" alt="${pup.alt || 'KUSA registered Rottweiler puppy bred by Spartan Rottweilers, Cape Town'}" loading="lazy">`;
     tile.addEventListener('click', () => openPuppyLightbox(i));
     puppyGrid.appendChild(tile);
   });

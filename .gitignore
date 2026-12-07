@@ -1,2 +1,5 @@
 .idea/
 .DS_Store
+
+# Upload package for the web host (rebuild before each upload)
+spartan-rottweilers-upload.zip
