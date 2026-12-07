@@ -33,7 +33,7 @@
 <!-- Version number (?v=...): when you change style.css or script.js, raise this
      number here AND on the script line at the bottom of the page. This makes
      visitors' browsers load the new files instead of an old saved copy. -->
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
@@ -154,20 +154,24 @@
       </div>
     </div>
 
-    <form class="enquiry" action="https://formsubmit.co/bw.mullany@hotmail.com" method="POST">
-      <!-- Enquiry form. Messages are sent to the email address in the line above
-           (through the free service formsubmit.co). To change where enquiries go,
-           change that email address.
-           The hidden lines below are form settings that visitors never see:
-           the email subject line, the email layout, and the page shown after sending. -->
-      <input type="hidden" name="_subject" value="New puppy enquiry — Spartan Rottweilers website">
-      <input type="hidden" name="_template" value="table">
+    <form class="enquiry" action="https://api.web3forms.com/submit" method="POST">
+      <!-- Enquiry form. Messages are sent by the free service Web3Forms (web3forms.com)
+           to the email address the access key below was created with (bw.mullany@hotmail.com).
+           ACCESS KEY: the long code on the access_key line below. It is meant to be in the page
+           and is not a password. It belongs to the Web3Forms account for bw.mullany@hotmail.com.
+           To send enquiries to a different email address, create a new key on web3forms.com
+           with that address and paste it between the quotation marks in place of this one.
+           The other hidden lines are settings visitors never see: the email subject line,
+           the sender name, and the page shown after sending. -->
+      <input type="hidden" name="access_key" value="bd69addf-16b4-40a9-962e-50d63bdd0545">
+      <input type="hidden" name="subject" value="New puppy enquiry — Spartan Rottweilers website">
+      <input type="hidden" name="from_name" value="Spartan Rottweilers website">
       <!-- Page shown after sending: thank-you.html. Its full web address is filled in
            automatically by script.js, so this works on any website address. -->
-      <input type="hidden" name="_next" id="formNext" value="thank-you.html">
-      <!-- Spam trap: a hidden box that people never see, but spam bots fill in.
-           Messages with this box filled in are thrown away. Leave it as it is. -->
-      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <input type="hidden" name="redirect" id="formNext" value="thank-you.html">
+      <!-- Spam trap: a hidden box that people never see, but spam bots tick.
+           Messages with this box ticked are thrown away. Leave it as it is. -->
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
 
       <div>
         <label for="name">Name</label>
@@ -220,6 +224,6 @@
   </div>
 </div>
 
-<script src="script.js?v=4"></script> <!-- Raise ?v= when script.js changes (see note at the top) -->
+<script src="script.js?v=5"></script> <!-- Raise ?v= when script.js changes (see note at the top) -->
 </body>
 </html>
