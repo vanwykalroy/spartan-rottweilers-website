@@ -23,6 +23,16 @@ The client came in with two draft pages and no defined structure. This project c
 
 ---
 
+## Screenshots
+
+<p>
+  <img src="screenshots/desktop.webp" alt="Spartan Rottweilers website on desktop" width="68%">
+  &nbsp;
+  <img src="screenshots/mobile.jpg" alt="Spartan Rottweilers website on a phone" width="24%">
+</p>
+
+---
+
 ## Features
 
 - **Our Dogs:** cards for each dog that open a pop-up with photos, pedigree (sire and dam) and story
@@ -62,6 +72,7 @@ spartan-rottweilers-website/
 ├── style.css         # design and layout
 ├── script.js         # dog and puppy lists, pop-ups, menu
 ├── images/           # logo, dog photos and puppies/ folder
+├── screenshots/      # README screenshots (not uploaded to the live site)
 ├── favicon.ico       # browser tab icon
 ├── apple-touch-icon.png  # phone home-screen icon
 └── .htaccess         # redirects http:// to https://
